@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-🌻 &nbsp;I'm currently working on **I'm currently learning **Data and automation to solve real-world business problems****  
+🌻 &nbsp; **I'm currently learning **Data and automation to solve real-world business problems****  
 🙋🏻‍♀️ &nbsp;Pronouns: ****she/her****  
 ⚡ &nbsp;Fun fact: ****My projects often begin with “Let’s see what happens…” and end with “Wait, this actually works!”****
 
