@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/vijayanaghate05">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=c69bee&fontSize=54&height=90&width=698&text=Hello,%20I'm%20Vijaya!!✨" alt="Hello, I&#39;m Vijaya!!✨" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=c69bee&fontSize=54&height=90&width=698&text=Hello,%20I'm%20Vijaya!!" alt="Hello, I&#39;m Vijaya!!" />
   </a>
 </p>
 
