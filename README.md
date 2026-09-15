@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/vijayanaghate05">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=c69bee&fontSize=54&height=90&width=698&text=Hello,%20I'm%20Vijaya!!" alt="Hello, I&#39;m Vijaya!!" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=c69bee&fontSize=54&height=90&width=698&text=Hello!%20I'm%20Vijaya!!" alt="Hello! I&#39;m Vijaya!!" />
   </a>
 </p>
 
@@ -10,11 +10,11 @@
 
 ### 🚀 About Me
 
-🌻 &nbsp; **I'm currently learning **Data and automation to solve real-world business problems****  
-🙋🏻‍♀️ &nbsp;Pronouns: ****she/her****  
+🔭 &nbsp;I'm currently working on **I'm currently learning **Data and automation to solve real-world business problems****  
+😄 &nbsp;Pronouns: ****she/her****  
 ⚡ &nbsp;Fun fact: ****My projects often begin with “Let’s see what happens…” and end with “Wait, this actually works!”****
 
-###  Tech Stack
+### 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -33,7 +33,7 @@
 ### 🔗 Connect With Me
 
 <p align="left">
-  <a href="mailto:vijayanaghate@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:vijayanaghate@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ### 📊 GitHub Stats
@@ -46,7 +46,7 @@
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vijayanaghate05&bg_color=00000000&color=c69bee&line=c69bee&point=1f2328&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=vijayanaghate05&bg_color=00000000&color=c69bee&line=c69bee&point=1f2328&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ### 💭 Dev Quote
@@ -57,3 +57,4 @@
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/vijayanaghate05">vijayanaghate05</a></i></p>
+
